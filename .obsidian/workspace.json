@@ -1,0 +1,210 @@
+{
+  "main": {
+    "id": "9cbbbee1fe7e52d5",
+    "type": "split",
+    "children": [
+      {
+        "id": "3a940603803fc2dc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d597e048f25ade42",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03-Notes-Teori/Networking.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Networking"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4167467db196977c",
+    "type": "split",
+    "children": [
+      {
+        "id": "e79e02e4d04e04d0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "228a266d25f66873",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c6f4d166e09ff1e5",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "895384be8dfba190",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "158b0beb5bc0c6c2",
+    "type": "split",
+    "children": [
+      {
+        "id": "6d0dab9ba3196fea",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "65bfb45526814319",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "02-TryHackMe-Writeups/Writeup-OffensiveSec Intro.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "2617c095c5314983",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "02-TryHackMe-Writeups/Writeup-OffensiveSec Intro.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "d8703bf0ddcbb707",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c88a74d0a07bf081",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "4a87f5b526dbe264",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "02-TryHackMe-Writeups/Writeup-OffensiveSec Intro.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "228a266d25f66873",
+  "lastOpenFiles": [
+    "03-Notes-Teori/WinBasic.md",
+    "03-Notes-Teori/Networking.md",
+    "03-Notes-Teori/OS Introduction.md",
+    "03-Notes-Teori/Careers.md",
+    "01-Chearsheets/LinuxFunda.md",
+    "01-Chearsheets/Scanning-Cheatsheet.md",
+    "Template-Writeup.md",
+    "thm-Writeup/Halo.md",
+    "thm-Writeup/README.md",
+    "02-TryHackMe-Writeups/Writeup-OffensiveSec Intro.md",
+    "02-TryHackMe-Writeups/Writeup-DefensiveSec Intro.md",
+    "Template-Cheatsheet.md",
+    "Welcome.md",
+    "03-Notes-Teori",
+    "02-TryHackMe-Writeups",
+    "01-Chearsheets"
+  ]
+}
